@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0.0",
+  "attribution_policy": {
+    "disclaimer": "External YouTube references are publicly linked for optional visual context only; creators are not affiliated with or endorsed by DiamondCheck.",
+    "zero_hosting": true
+  },
+  "hitting": {
+    "DC-HIT-01-HEAD-STAB": {
+      "label": "Head stability & tilt",
+      "practice_plan": {
+        "main_focus": "Keep eyes level on the contact zone through load and swing so the head does not drop or lunge early.",
+        "routine_10_15_min": [
+          "3x8 dry swings watching a fixed spot on the tee/ball until finish.",
+          "3x8 tee swings with a light focus on quiet eyes through contact.",
+          "2x6 front-toss or soft-toss balls prioritizing balance over max exit speed."
+        ],
+        "verify_next_clip": "Side view at belt height, head to cleats in frame."
+      },
+      "references": [
+        {
+          "channel": "YouGoProBaseball",
+          "title": "5 Baseball Hitting Drills to KEEP HEAD DOWN",
+          "search_query": "YouGoProBaseball hitting drills keep head down"
+        },
+        {
+          "channel": "AntonelliBaseball",
+          "title": "How To Keep Your Head Still When Hitting",
+          "url": "https://www.youtube.com/watch?v=M2NrDN0FHrY"
+        },
+        {
+          "channel": "UltimateBaseballTraining",
+          "title": "Baseball Hitting Drills for Kids Who Pull Their Head",
+          "search_query": "UltimateBaseballTraining hitting drills pull head"
+        }
+      ]
+    },
+    "DC-HIT-02-CAST-HANDS": {
+      "label": "Casting hands away from body",
+      "practice_plan": {
+        "main_focus": "Keep hands close to the back shoulder at launch so the barrel stays inside the ball longer.",
+        "routine_10_15_min": [
+          "3x8 knob-to-ball dry reps stopping just before extension.",
+          "3x8 tee swings with the tee slightly inside middle.",
+          "2x6 soft-toss swings focusing on a compact turn."
+        ],
+        "verify_next_clip": "Side view showing hands, torso, and barrel path."
+      },
+      "references": [
+        {
+          "channel": "UltimateBaseballTraining",
+          "title": "Casting & Barrel Path Drills",
+          "search_query": "UltimateBaseballTraining stop casting baseball swing"
+        },
+        {
+          "channel": "YouGoProBaseball",
+          "title": "4 Baseball Hitting Drills for Proper Bat Path",
+          "search_query": "YouGoProBaseball proper bat path drills"
+        }
+      ]
+    },
+    "DC-HIT-03-DROP-SHLDR": {
+      "label": "Dropping back shoulder",
+      "practice_plan": {
+        "main_focus": "Rotate shoulders on a controlled tilt without dipping the back shoulder under the pitch.",
+        "routine_10_15_min": [
+          "3x6 posture holds in stance checking level shoulders.",
+          "3x8 middle-middle tee swings focusing on line-drive contact.",
+          "2x6 BP/toss swings emphasizing smooth finish."
+        ],
+        "verify_next_clip": "Side view with full torso and finish room."
+      },
+      "references": [
+        {
+          "channel": "AntonelliBaseball",
+          "title": "Shoulder Tilt & Posture Cues",
+          "search_query": "AntonelliBaseball dropping back shoulder hitting"
+        },
+        {
+          "channel": "YouGoProBaseball",
+          "title": "3 Hitting Drills To Stop Lunging / Posture",
+          "search_query": "YouGoProBaseball stop lunging hitting drills"
+        }
+      ]
+    },
+    "DC-HIT-04-STEP-BUCKET": {
+      "label": "Stepping in the bucket",
+      "practice_plan": {
+        "main_focus": "Stride toward the pitcher on a repeatable line instead of drifting away toward third/first.",
+        "routine_10_15_min": [
+          "3x8 stride-and-freeze checks to a floor line or chalk mark.",
+          "3x8 tee swings landing on a consistent front-foot line.",
+          "2x6 soft-toss swings keeping front hip from flying open early."
+        ],
+        "verify_next_clip": "Side view capturing both cleats at landing."
+      },
+      "references": [
+        {
+          "channel": "YouGoProBaseball",
+          "title": "The Griffey Drill (Stride to Balance)",
+          "url": "https://www.youtube.com/shorts/-IkWSQKWwgI"
+        },
+        {
+          "channel": "YouGoProBaseball",
+          "title": "Stepping in the Bucket, Over Striding",
+          "search_query": "YouGoProBaseball stepping in the bucket"
+        }
+      ]
+    },
+    "DC-HIT-05-NO-HIP-ROT": {
+      "label": "Poor hip rotation / pivot",
+      "practice_plan": {
+        "main_focus": "Turn the back hip and pivot the back foot smoothly to power the swing without spinning off balance.",
+        "routine_10_15_min": [
+          "3x8 pivot-only hip turns (no bat) to feel back-side rotation.",
+          "3x8 tee swings syncing back-foot pivot with contact.",
+          "2x6 front-toss swings holding finish for 1 second."
+        ],
+        "verify_next_clip": "Side view with hips and cleats visible."
+      },
+      "references": [
+        {
+          "channel": "YouGoProBaseball",
+          "title": "3 Baseball Hitting Drills To Maximize Hip Rotation",
+          "url": "https://www.youtube.com/watch?v=XH3ZxAR1jKY"
+        },
+        {
+          "channel": "UltimateBaseballTraining",
+          "title": "Increase Hip Torque Ballistic Backside Drill",
+          "url": "https://www.youtube.com/watch?v=GbQII1_CQWU"
+        }
+      ]
+    },
+    "DC-HIT-06-PULL-EARLY": {
+      "label": "Pulling off the ball early",
+      "practice_plan": {
+        "main_focus": "Stay connected through contact so the front shoulder does not fly open ahead of the barrel.",
+        "routine_10_15_min": [
+          "3x8 middle/opposite-field tee swings.",
+          "3x8 two-ball or connection-cue swings at 70% effort.",
+          "2x6 soft-toss rounds driving balls up the middle."
+        ],
+        "verify_next_clip": "Side view at belt height through contact."
+      },
+      "references": [
+        {
+          "channel": "AntonelliBaseball",
+          "title": "Two Drills To Stop Pulling Off the Ball",
+          "search_query": "AntonelliBaseball two drills stop pulling off the ball"
+        },
+        {
+          "channel": "AntonelliBaseball",
+          "title": "Stop Pulling Off With No Peeks Drill",
+          "search_query": "AntonelliBaseball no peeks drill"
+        }
+      ]
+    },
+    "DC-HIT-07-BAR-ARM": {
+      "label": "Barring front arm",
+      "practice_plan": {
+        "main_focus": "Keep a soft bend in the lead elbow at load before extending cleanly through contact.",
+        "routine_10_15_min": [
+          "3x8 stance-to-launch checks verifying slight elbow bend.",
+          "3x8 tee swings focusing on quick hands to the ball.",
+          "2x6 short-box toss reps."
+        ],
+        "verify_next_clip": "Side view with lead arm unobstructed."
+      },
+      "references": [
+        {
+          "channel": "YouGoProBaseball",
+          "title": "Front Arm Connection & Launch Drills",
+          "search_query": "YouGoProBaseball barring front arm hitting"
+        },
+        {
+          "channel": "UltimateBaseballTraining",
+          "title": "Lead Arm Mechanics Drills",
+          "search_query": "UltimateBaseballTraining barred front arm hitting"
+        }
+      ]
+    },
+    "DC-HIT-08-WEIGHT-SHIFT": {
+      "label": "Weight shift & load timing",
+      "practice_plan": {
+        "main_focus": "Gather slightly back on load, then transfer weight forward smoothly as the front foot lands.",
+        "routine_10_15_min": [
+          "3x8 slow-motion load-to-stride pauses.",
+          "3x8 tee swings emphasizing rhythm over force.",
+          "2x6 front-toss swings."
+        ],
+        "verify_next_clip": "Side view showing full stride and transfer."
+      },
+      "references": [
+        {
+          "channel": "UltimateBaseballTraining",
+          "title": "Footwork & Weight Transfer Drills",
+          "search_query": "UltimateBaseballTraining weight shift load timing hitting"
+        },
+        {
+          "channel": "AntonelliBaseball",
+          "title": "Weight Back & Load Timing",
+          "search_query": "AntonelliBaseball load timing hitting"
+        }
+      ]
+    },
+    "DC-HIT-09-TOP-RELEASE": {
+      "label": "Premature top-hand release",
+      "practice_plan": {
+        "main_focus": "Stay through contact with both hands before letting the top hand release into the finish.",
+        "routine_10_15_min": [
+          "3x8 two-hand finish holds on the tee.",
+          "3x8 extension-focused soft toss.",
+          "2x6 game-speed swings."
+        ],
+        "verify_next_clip": "Side view with space for full follow-through."
+      },
+      "references": [
+        {
+          "channel": "AntonelliBaseball",
+          "title": "Finish Through Contact Drills",
+          "search_query": "AntonelliBaseball top hand release hitting"
+        },
+        {
+          "channel": "YouGoProBaseball",
+          "title": "Follow-Through & Extension Drills",
+          "search_query": "YouGoProBaseball extension follow through hitting"
+        }
+      ]
+    },
+    "DC-HIT-10-FINISH-BAL": {
+      "label": "Unbalanced finish",
+      "practice_plan": {
+        "main_focus": "Finish under control with back toes up and weight balanced—stop immediately if losing footing.",
+        "routine_10_15_min": [
+          "3x8 balance-hold swings (freeze for 2 seconds after contact).",
+          "3x8 tee swings at 75% effort.",
+          "2x6 soft-toss swings."
+        ],
+        "verify_next_clip": "Side view from head to cleats through finish."
+      },
+      "references": [
+        {
+          "channel": "YouGoProBaseball",
+          "title": "Balance & Finish Drills",
+          "search_query": "YouGoProBaseball unbalanced finish hitting drill"
+        },
+        {
+          "channel": "UltimateBaseballTraining",
+          "title": "Swing Balance Drills",
+          "search_query": "UltimateBaseballTraining swing balance drill"
+        }
+      ]
+    }
+  },
+  "pitching": {
+    "notes": "Populate verified YouTube URLs per check during your link audit; stop immediately if any arm, elbow, or shoulder pain occurs.",
+    "checks_01_to_10": [
+      { "id": "DC-PIT-01", "focus": "Balanced leg lift & posture", "channels": ["Coach Dan Blewett", "Trevor Bauer pitching", "Driveline Baseball"] },
+      { "id": "DC-PIT-02", "focus": "Direction toward home plate on stride", "channels": ["Coach Dan Blewett", "Baseball Rebellion"] },
+      { "id": "DC-PIT-03", "focus": "Glove-side tuck & front-side stability", "channels": ["Coach Dan Blewett", "Top Velocity"] },
+      { "id": "DC-PIT-04", "focus": "On-time arm action without rushing", "channels": ["Driveline Baseball", "Coach Dan Blewett"] },
+      { "id": "DC-PIT-05", "focus": "Firm front-leg brace at release", "channels": ["Coach Dan Blewett", "Baseball Rebellion"] },
+      { "id": "DC-PIT-06", "focus": "Trunk tilt & release consistency", "channels": ["Driveline Baseball", "Coach Dan Blewett"] },
+      { "id": "DC-PIT-07", "focus": "Head position through release", "channels": ["Coach Dan Blewett", "RPP Baseball"] },
+      { "id": "DC-PIT-08", "focus": "Deceleration & athletic fielding finish", "channels": ["Coach Dan Blewett", "Driveline Baseball"] },
+      { "id": "DC-PIT-09", "focus": "Repeatable tempo from stretch/windup", "channels": ["Coach Dan Blewett", "AntonelliBaseball"] },
+      { "id": "DC-PIT-10", "focus": "Command & strike-zone repeatability", "channels": ["Coach Dan Blewett", "RPP Baseball"] }
+    ]
+  },
+  "fielding": {
+    "notes": "Populate verified YouTube URLs per check during your link audit.",
+    "checks_01_to_10": [
+      { "id": "DC-FLD-01", "focus": "Ready stance & weight on balls of feet", "channels": ["UltimateBaseballTraining", "YouGoProBaseball"] },
+      { "id": "DC-FLD-02", "focus": "First-step burst & angle", "channels": ["YouGoProBaseball", "AntonelliBaseball"] },
+      { "id": "DC-FLD-03", "focus": "Glove out in front of eyes/body", "channels": ["UltimateBaseballTraining", "AntonelliBaseball"] },
+      { "id": "DC-FLD-04", "focus": "Hip hinge & low posture (no butt-up)", "channels": ["YouGoProBaseball", "UltimateBaseballTraining"] },
+      { "id": "DC-FLD-05", "focus": "Soft hands & two-hand funnel", "channels": ["UltimateBaseballTraining", "AntonelliBaseball"] },
+      { "id": "DC-FLD-06", "focus": "Crow-hop / transfer footwork", "channels": ["YouGoProBaseball", "AntonelliBaseball"] },
+      { "id": "DC-FLD-07", "focus": "Chest aligned to target on throw", "channels": ["AntonelliBaseball", "YouGoProBaseball"] },
+      { "id": "DC-FLD-08", "focus": "Backhand / forehand recovery balance", "channels": ["UltimateBaseballTraining", "YouGoProBaseball"] },
+      { "id": "DC-FLD-09", "focus": "Pop-up / fly-ball routing & vision", "channels": ["MOJO Sports", "AntonelliBaseball"] },
+      { "id": "DC-FLD-10", "focus": "Reset to athletic cover position", "channels": ["YouGoProBaseball", "AntonelliBaseball"] }
+    ]
+  }
+}
