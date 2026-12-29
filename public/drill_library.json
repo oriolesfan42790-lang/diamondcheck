@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "attribution_policy": {
     "disclaimer": "External YouTube references are publicly linked for optional visual context only; creators are not affiliated with or endorsed by DiamondCheck.",
     "zero_hosting": true
@@ -224,7 +224,7 @@
     "DC-HIT-10-FINISH-BAL": {
       "label": "Unbalanced finish",
       "practice_plan": {
-        "main_focus": "Finish under control with back toes up and weight balanced—stop immediately if losing footing.",
+        "main_focus": "Finish under control with back toes up and weight balanced\u2014stop immediately if losing footing.",
         "routine_10_15_min": [
           "3x8 balance-hold swings (freeze for 2 seconds after contact).",
           "3x8 tee swings at 75% effort.",
@@ -249,132 +249,408 @@
   "pitching": {
     "safety_note": "Stop immediately if any arm, elbow, or shoulder pain occurs.",
     "checks": {
-      "DC-PIT-01": {
-        "label": "Balanced leg lift & posture",
+      "DC-PIT-01-BALANCE-LIFT": {
+        "label": "Leg-lift balance & sway",
+        "practice_plan": {
+          "main_focus": "Hold balanced knee lift; stop immediately if arm/shoulder pain occurs.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "DanBlewett", "title": "Demonstrating The Best Pitching Drills For Youth Pitchers", "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk" },
-          { "channel": "ARMPitchingDevelopment", "title": "Youth Baseball Pitching Mechanics Simplified", "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ" }
+          {
+            "channel": "DanBlewett",
+            "title": "Demonstrating The Best Pitching Drills For Youth Pitchers",
+            "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk"
+          },
+          {
+            "channel": "ARMPitchingDevelopment",
+            "title": "Youth Baseball Pitching Mechanics Simplified",
+            "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ"
+          }
         ]
       },
-      "DC-PIT-02": {
-        "label": "Direction toward home plate on stride",
+      "DC-PIT-02-STRIDE-SHORT": {
+        "label": "Striding too short",
+        "practice_plan": {
+          "main_focus": "Build controlled stride length without rushing front-foot plant.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "DanBlewett", "title": "Pitching Drills That Are Easy to Learn and Teach", "url": "https://www.youtube.com/watch?v=mFkBc07D_hA&vl=en" },
-          { "channel": "ARMPitchingDevelopment", "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers", "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU" }
+          {
+            "channel": "DanBlewett",
+            "title": "Pitching Drills That Are Easy to Learn and Teach",
+            "url": "https://www.youtube.com/watch?v=mFkBc07D_hA&vl=en"
+          },
+          {
+            "channel": "ARMPitchingDevelopment",
+            "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers",
+            "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU"
+          }
         ]
       },
-      "DC-PIT-03": {
-        "label": "Glove-side tuck & front-side stability",
+      "DC-PIT-03-STRIDE-ALIGN": {
+        "label": "Stride direction offline",
+        "practice_plan": {
+          "main_focus": "Align stride toward target line; stop immediately if pain occurs.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "DanBlewett", "title": "Demonstrating The Best Pitching Drills For Youth Pitchers", "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk" }
+          {
+            "channel": "DanBlewett",
+            "title": "Demonstrating The Best Pitching Drills For Youth Pitchers",
+            "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk"
+          }
         ]
       },
-      "DC-PIT-04": {
-        "label": "On-time arm action without rushing",
+      "DC-PIT-04-OPEN-EARLY": {
+        "label": "Opening hips/shoulders early",
+        "practice_plan": {
+          "main_focus": "Stay closed during stride until front foot plants.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "Driveline Baseball", "title": "Fun Youth Baseball Drill for Pitching: Levels", "url": "https://www.youtube.com/watch?v=QHB0iUm10As" },
-          { "channel": "ARMPitchingDevelopment", "title": "Youth Baseball Pitching Mechanics Simplified", "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ" }
+          {
+            "channel": "Driveline Baseball",
+            "title": "Fun Youth Baseball Drill for Pitching: Levels",
+            "url": "https://www.youtube.com/watch?v=QHB0iUm10As"
+          },
+          {
+            "channel": "ARMPitchingDevelopment",
+            "title": "Youth Baseball Pitching Mechanics Simplified",
+            "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ"
+          }
         ]
       },
-      "DC-PIT-05": {
-        "label": "Firm front-leg brace at release",
+      "DC-PIT-05-ARM-LATE": {
+        "label": "Late arm / inefficient path",
+        "practice_plan": {
+          "main_focus": "Sync arm lift with foot strike; stop immediately if pain occurs.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "ARMPitchingDevelopment", "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers", "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU" }
+          {
+            "channel": "ARMPitchingDevelopment",
+            "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers",
+            "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU"
+          }
         ]
       },
-      "DC-PIT-06": {
-        "label": "Trunk tilt & release consistency",
+      "DC-PIT-06-ELBOW-DROP": {
+        "label": "Dropped elbow at cocking",
+        "practice_plan": {
+          "main_focus": "Watch for elbow drop or inverted-W cues; stop if any pain occurs.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "Driveline Baseball", "title": "Fun Youth Baseball Drill for Pitching: Levels", "url": "https://www.youtube.com/watch?v=QHB0iUm10As" }
+          {
+            "channel": "Driveline Baseball",
+            "title": "Fun Youth Baseball Drill for Pitching: Levels",
+            "url": "https://www.youtube.com/watch?v=QHB0iUm10As"
+          }
         ]
       },
-      "DC-PIT-07": {
-        "label": "Head position through release",
+      "DC-PIT-07-GLOVE-FLY": {
+        "label": "Glove-side flying out",
+        "practice_plan": {
+          "main_focus": "Tuck glove side cleanly toward ribs instead of pulling offline.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "DanBlewett", "title": "Pitching Drills That Are Easy to Learn and Teach", "url": "https://www.youtube.com/watch?v=mFkBc07D_hA&vl=en" }
+          {
+            "channel": "DanBlewett",
+            "title": "Pitching Drills That Are Easy to Learn and Teach",
+            "url": "https://www.youtube.com/watch?v=mFkBc07D_hA&vl=en"
+          }
         ]
       },
-      "DC-PIT-08": {
-        "label": "Deceleration & athletic fielding finish",
+      "DC-PIT-08-LOWER-HALF": {
+        "label": "Lack of lower-half drive",
+        "practice_plan": {
+          "main_focus": "Drive momentum from back leg into a braced front leg.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "DanBlewett", "title": "Demonstrating The Best Pitching Drills For Youth Pitchers", "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk" }
+          {
+            "channel": "DanBlewett",
+            "title": "Demonstrating The Best Pitching Drills For Youth Pitchers",
+            "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk"
+          }
         ]
       },
-      "DC-PIT-09": {
-        "label": "Repeatable tempo from stretch/windup",
+      "DC-PIT-09-KNEE-BLOCK": {
+        "label": "Insufficient front-knee block",
+        "practice_plan": {
+          "main_focus": "Stabilize front leg at release so trunk can rotate over it.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "ARMPitchingDevelopment", "title": "Youth Baseball Pitching Mechanics Simplified", "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ" }
+          {
+            "channel": "ARMPitchingDevelopment",
+            "title": "Youth Baseball Pitching Mechanics Simplified",
+            "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ"
+          }
         ]
       },
-      "DC-PIT-10": {
-        "label": "Command & strike-zone repeatability",
+      "DC-PIT-10-FINISH-POST": {
+        "label": "Finish balance & decel",
+        "practice_plan": {
+          "main_focus": "Finish athletic and balanced; stop immediately if pain occurs.",
+          "routine_10_15_min": [
+            "3x6 towel/dry posture reps checking alignment without throwing.",
+            "3x6 flat-ground throws at 60\u201370% effort focusing on the cue.",
+            "2x5 controlled reps; stop immediately if any arm/elbow/shoulder pain occurs."
+          ],
+          "verify_next_clip": "Camera angle: Open-side, 60fps preferred."
+        },
         "references": [
-          { "channel": "ARMPitchingDevelopment", "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers", "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU" }
+          {
+            "channel": "ARMPitchingDevelopment",
+            "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers",
+            "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU"
+          }
         ]
       }
     }
   },
   "fielding": {
     "checks": {
-      "DC-FLD-01": {
-        "label": "Ready stance & weight on balls of feet",
+      "DC-FLD-01-STANCE-BASE": {
+        "label": "High/narrow ready stance",
+        "practice_plan": {
+          "main_focus": "Bend knees with weight on balls of feet for quick reaction.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Front-on view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "Ultimate Baseball Fielding Drills (HD)", "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "Ultimate Baseball Fielding Drills (HD)",
+            "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI"
+          }
         ]
       },
-      "DC-FLD-02": {
-        "label": "First-step burst & angle",
+      "DC-FLD-02-PREP-TIMING": {
+        "label": "Late or missed prep step",
+        "practice_plan": {
+          "main_focus": "Time hop/prep step with release rather than standing flat-footed.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Front-on or open view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "BEST Baseball Fielding Drills for Youth Players!", "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "BEST Baseball Fielding Drills for Youth Players!",
+            "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ"
+          }
         ]
       },
-      "DC-FLD-03": {
-        "label": "Glove out in front of eyes/body",
+      "DC-FLD-03-GLOVE-PLANE": {
+        "label": "Fielding behind body / glove back",
+        "practice_plan": {
+          "main_focus": "Field out in front of eyes so bounces stay visible.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Front-on or open view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "Simple & Easy Baseball Fielding Drills for Kids!", "url": "https://www.youtube.com/watch?v=n7_mciKbLRo" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "Simple & Easy Baseball Fielding Drills for Kids!",
+            "url": "https://www.youtube.com/watch?v=n7_mciKbLRo"
+          }
         ]
       },
-      "DC-FLD-04": {
-        "label": "Hip hinge & low posture (no butt-up)",
+      "DC-FLD-04-CHEST-BLOCK": {
+        "label": "Stabbing at hops vs blocking",
+        "practice_plan": {
+          "main_focus": "Get square and cushion/block bad hops instead of jabbing.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Front-on or open view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "Baseball Fielding Drills - Point Positioning Drill", "url": "https://m.youtube.com/live/y_YqRQ86Pp8?pp=QAFIAQ%3D%3D" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "Baseball Fielding Drills - Point Positioning Drill",
+            "url": "https://m.youtube.com/live/y_YqRQ86Pp8"
+          }
         ]
       },
-      "DC-FLD-05": {
-        "label": "Soft hands & two-hand funnel",
+      "DC-FLD-05-FUNNEL-HANDS": {
+        "label": "One-hand funnel / slow transfer",
+        "practice_plan": {
+          "main_focus": "Bring ball smoothly to throwing hand before releasing.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Front-on or open view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "Simple & Easy Baseball Fielding Drills for Kids!", "url": "https://www.youtube.com/watch?v=n7_mciKbLRo" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "Simple & Easy Baseball Fielding Drills for Kids!",
+            "url": "https://www.youtube.com/watch?v=n7_mciKbLRo"
+          }
         ]
       },
-      "DC-FLD-06": {
-        "label": "Crow-hop / transfer footwork",
+      "DC-FLD-06-FOOTWORK-ANGLE": {
+        "label": "Straight-line pursuit vs angle",
+        "practice_plan": {
+          "main_focus": "Take curved angles to cut off grounders and stay balanced.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Front-on or open view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "BEST Baseball Fielding Drills for Youth Players!", "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "BEST Baseball Fielding Drills for Youth Players!",
+            "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ"
+          }
         ]
       },
-      "DC-FLD-07": {
-        "label": "Chest aligned to target on throw",
+      "DC-FLD-07-CROW-HOP": {
+        "label": "Shuffling instead of crow-hop",
+        "practice_plan": {
+          "main_focus": "Use a clean crow-hop or skip transfer into the throw.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Open-side view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "Ultimate Baseball Fielding Drills (HD)", "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "Ultimate Baseball Fielding Drills (HD)",
+            "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI"
+          }
         ]
       },
-      "DC-FLD-08": {
-        "label": "Backhand / forehand recovery balance",
+      "DC-FLD-08-BACKHAND-ERR": {
+        "label": "Awkward backhand posture",
+        "practice_plan": {
+          "main_focus": "Drop back hip and match glove angle on backhand balls.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Front-on or open view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "BEST Baseball Fielding Drills for Youth Players!", "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "BEST Baseball Fielding Drills for Youth Players!",
+            "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ"
+          }
         ]
       },
-      "DC-FLD-09": {
-        "label": "Pop-up / fly-ball routing & vision",
+      "DC-FLD-09-FIRSTBASE-STRETCH": {
+        "label": "Stretching too early at 1B",
+        "practice_plan": {
+          "main_focus": "Track the throw first, then stretch toward the ball.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Front-on or open view."
+        },
         "references": [
-          { "channel": "DominateTheDiamond", "title": "3 great drills for teaching kids how to catch fly balls", "url": "https://www.youtube.com/watch?v=Lnfgd_ld_CM" },
-          { "channel": "UltimateBaseballTraining", "title": "How to Catch a Fly Ball | Baseball Outfield Tips", "url": "https://www.youtube.com/watch?v=WdbqY-glNxA" }
+          {
+            "channel": "DominateTheDiamond",
+            "title": "3 great drills for teaching kids how to catch fly balls",
+            "url": "https://www.youtube.com/watch?v=Lnfgd_ld_CM"
+          },
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "How to Catch a Fly Ball | Baseball Outfield Tips",
+            "url": "https://www.youtube.com/watch?v=WdbqY-glNxA"
+          }
         ]
       },
-      "DC-FLD-10": {
-        "label": "Reset to athletic cover position",
+      "DC-FLD-10-CUTOFF-THROW": {
+        "label": "Rushed/offline cutoff throw",
+        "practice_plan": {
+          "main_focus": "Square chest to target and finish through release.",
+          "routine_10_15_min": [
+            "3x8 stationary stance/glove-plane holds checking balance.",
+            "3x8 short-hop or rolled grounders focusing on clean transfer.",
+            "2x6 game-speed reps with controlled finish."
+          ],
+          "verify_next_clip": "Camera angle: Open-side view."
+        },
         "references": [
-          { "channel": "UltimateBaseballTraining", "title": "Ultimate Baseball Fielding Drills (HD)", "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI" }
+          {
+            "channel": "UltimateBaseballTraining",
+            "title": "Ultimate Baseball Fielding Drills (HD)",
+            "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI"
+          }
         ]
       }
     }
