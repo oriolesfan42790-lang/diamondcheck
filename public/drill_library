@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "attribution_policy": {
     "disclaimer": "External YouTube references are publicly linked for optional visual context only; creators are not affiliated with or endorsed by DiamondCheck.",
     "zero_hosting": true
@@ -18,19 +18,14 @@
       },
       "references": [
         {
-          "channel": "YouGoProBaseball",
-          "title": "5 Baseball Hitting Drills to KEEP HEAD DOWN",
-          "search_query": "YouGoProBaseball hitting drills keep head down"
-        },
-        {
           "channel": "AntonelliBaseball",
           "title": "How To Keep Your Head Still When Hitting",
           "url": "https://www.youtube.com/watch?v=M2NrDN0FHrY"
         },
         {
-          "channel": "UltimateBaseballTraining",
-          "title": "Baseball Hitting Drills for Kids Who Pull Their Head",
-          "search_query": "UltimateBaseballTraining hitting drills pull head"
+          "channel": "AntonelliBaseball",
+          "title": "Antonelli Baseball Hitting Drills",
+          "url": "https://www.youtube.com/watch?v=3ZrOASNALwg"
         }
       ]
     },
@@ -47,14 +42,14 @@
       },
       "references": [
         {
-          "channel": "UltimateBaseballTraining",
-          "title": "Casting & Barrel Path Drills",
-          "search_query": "UltimateBaseballTraining stop casting baseball swing"
+          "channel": "AntonelliBaseball",
+          "title": "Baseball Hitting Drill To Stay Inside The Ball",
+          "url": "https://www.youtube.com/watch?v=olHUi6-Kdpc"
         },
         {
-          "channel": "YouGoProBaseball",
-          "title": "4 Baseball Hitting Drills for Proper Bat Path",
-          "search_query": "YouGoProBaseball proper bat path drills"
+          "channel": "NorthernBaseballTraining",
+          "title": "4 Simple Drills to Fix Dropping Hands and CRUSH the Ball!",
+          "url": "https://www.youtube.com/watch?v=ldnmbqNqhPg"
         }
       ]
     },
@@ -71,14 +66,14 @@
       },
       "references": [
         {
-          "channel": "AntonelliBaseball",
-          "title": "Shoulder Tilt & Posture Cues",
-          "search_query": "AntonelliBaseball dropping back shoulder hitting"
+          "channel": "UltimateBaseballTraining",
+          "title": "How To Stop Dropping Your Back Shoulder!",
+          "url": "https://www.youtube.com/watch?v=sEetqL_n5-k"
         },
         {
-          "channel": "YouGoProBaseball",
-          "title": "3 Hitting Drills To Stop Lunging / Posture",
-          "search_query": "YouGoProBaseball stop lunging hitting drills"
+          "channel": "NorthernBaseballTraining",
+          "title": "6 Hitting Drills To STOP Dropping Your Hands",
+          "url": "https://www.youtube.com/watch?v=LOXqwT__7nY"
         }
       ]
     },
@@ -101,8 +96,8 @@
         },
         {
           "channel": "YouGoProBaseball",
-          "title": "Stepping in the Bucket, Over Striding",
-          "search_query": "YouGoProBaseball stepping in the bucket"
+          "title": "Best Baseball Hitting Drills Ever Invented!",
+          "url": "https://www.youtube.com/watch?v=8IP_fvHirO4"
         }
       ]
     },
@@ -144,13 +139,13 @@
       "references": [
         {
           "channel": "AntonelliBaseball",
-          "title": "Two Drills To Stop Pulling Off the Ball",
-          "search_query": "AntonelliBaseball two drills stop pulling off the ball"
+          "title": "Two Drills To Stop You From Pulling Off the Ball",
+          "url": "https://www.youtube.com/watch?v=-giROv5qLvE"
         },
         {
           "channel": "AntonelliBaseball",
-          "title": "Stop Pulling Off With No Peeks Drill",
-          "search_query": "AntonelliBaseball no peeks drill"
+          "title": "Baseball Hitting Drill To Stay Inside The Ball",
+          "url": "https://www.youtube.com/watch?v=olHUi6-Kdpc"
         }
       ]
     },
@@ -167,14 +162,14 @@
       },
       "references": [
         {
-          "channel": "YouGoProBaseball",
-          "title": "Front Arm Connection & Launch Drills",
-          "search_query": "YouGoProBaseball barring front arm hitting"
+          "channel": "AntonelliBaseball",
+          "title": "Baseball Hitting Drill To Stay Inside The Ball",
+          "url": "https://www.youtube.com/watch?v=olHUi6-Kdpc"
         },
         {
-          "channel": "UltimateBaseballTraining",
-          "title": "Lead Arm Mechanics Drills",
-          "search_query": "UltimateBaseballTraining barred front arm hitting"
+          "channel": "NorthernBaseballTraining",
+          "title": "4 Simple Drills to Fix Dropping Hands and CRUSH the Ball!",
+          "url": "https://www.youtube.com/watch?v=ldnmbqNqhPg"
         }
       ]
     },
@@ -191,14 +186,14 @@
       },
       "references": [
         {
-          "channel": "UltimateBaseballTraining",
-          "title": "Footwork & Weight Transfer Drills",
-          "search_query": "UltimateBaseballTraining weight shift load timing hitting"
+          "channel": "MegRemSoftball",
+          "title": "2 Hitting Drills To Work On Driving Through The Ball & Avoid Falling Back",
+          "url": "https://www.youtube.com/watch?v=Sv-NAIOoVLw"
         },
         {
-          "channel": "AntonelliBaseball",
-          "title": "Weight Back & Load Timing",
-          "search_query": "AntonelliBaseball load timing hitting"
+          "channel": "YouGoProBaseball",
+          "title": "The Griffey Drill (Stride to Balance)",
+          "url": "https://www.youtube.com/shorts/-IkWSQKWwgI"
         }
       ]
     },
@@ -216,13 +211,13 @@
       "references": [
         {
           "channel": "AntonelliBaseball",
-          "title": "Finish Through Contact Drills",
-          "search_query": "AntonelliBaseball top hand release hitting"
+          "title": "Antonelli Baseball Hitting Drills",
+          "url": "https://www.youtube.com/watch?v=3ZrOASNALwg"
         },
         {
-          "channel": "YouGoProBaseball",
-          "title": "Follow-Through & Extension Drills",
-          "search_query": "YouGoProBaseball extension follow through hitting"
+          "channel": "MegRemSoftball",
+          "title": "2 Hitting Drills To Work On Driving Through The Ball & Avoid Falling Back",
+          "url": "https://www.youtube.com/watch?v=Sv-NAIOoVLw"
         }
       ]
     },
@@ -240,45 +235,148 @@
       "references": [
         {
           "channel": "YouGoProBaseball",
-          "title": "Balance & Finish Drills",
-          "search_query": "YouGoProBaseball unbalanced finish hitting drill"
+          "title": "The Griffey Drill (Stride to Balance)",
+          "url": "https://www.youtube.com/shorts/-IkWSQKWwgI"
         },
         {
-          "channel": "UltimateBaseballTraining",
-          "title": "Swing Balance Drills",
-          "search_query": "UltimateBaseballTraining swing balance drill"
+          "channel": "YouGoProBaseball",
+          "title": "Best Baseball Hitting Drills Ever Invented!",
+          "url": "https://www.youtube.com/watch?v=8IP_fvHirO4"
         }
       ]
     }
   },
   "pitching": {
-    "notes": "Populate verified YouTube URLs per check during your link audit; stop immediately if any arm, elbow, or shoulder pain occurs.",
-    "checks_01_to_10": [
-      { "id": "DC-PIT-01", "focus": "Balanced leg lift & posture", "channels": ["Coach Dan Blewett", "Trevor Bauer pitching", "Driveline Baseball"] },
-      { "id": "DC-PIT-02", "focus": "Direction toward home plate on stride", "channels": ["Coach Dan Blewett", "Baseball Rebellion"] },
-      { "id": "DC-PIT-03", "focus": "Glove-side tuck & front-side stability", "channels": ["Coach Dan Blewett", "Top Velocity"] },
-      { "id": "DC-PIT-04", "focus": "On-time arm action without rushing", "channels": ["Driveline Baseball", "Coach Dan Blewett"] },
-      { "id": "DC-PIT-05", "focus": "Firm front-leg brace at release", "channels": ["Coach Dan Blewett", "Baseball Rebellion"] },
-      { "id": "DC-PIT-06", "focus": "Trunk tilt & release consistency", "channels": ["Driveline Baseball", "Coach Dan Blewett"] },
-      { "id": "DC-PIT-07", "focus": "Head position through release", "channels": ["Coach Dan Blewett", "RPP Baseball"] },
-      { "id": "DC-PIT-08", "focus": "Deceleration & athletic fielding finish", "channels": ["Coach Dan Blewett", "Driveline Baseball"] },
-      { "id": "DC-PIT-09", "focus": "Repeatable tempo from stretch/windup", "channels": ["Coach Dan Blewett", "AntonelliBaseball"] },
-      { "id": "DC-PIT-10", "focus": "Command & strike-zone repeatability", "channels": ["Coach Dan Blewett", "RPP Baseball"] }
-    ]
+    "safety_note": "Stop immediately if any arm, elbow, or shoulder pain occurs.",
+    "checks": {
+      "DC-PIT-01": {
+        "label": "Balanced leg lift & posture",
+        "references": [
+          { "channel": "DanBlewett", "title": "Demonstrating The Best Pitching Drills For Youth Pitchers", "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk" },
+          { "channel": "ARMPitchingDevelopment", "title": "Youth Baseball Pitching Mechanics Simplified", "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ" }
+        ]
+      },
+      "DC-PIT-02": {
+        "label": "Direction toward home plate on stride",
+        "references": [
+          { "channel": "DanBlewett", "title": "Pitching Drills That Are Easy to Learn and Teach", "url": "https://www.youtube.com/watch?v=mFkBc07D_hA&vl=en" },
+          { "channel": "ARMPitchingDevelopment", "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers", "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU" }
+        ]
+      },
+      "DC-PIT-03": {
+        "label": "Glove-side tuck & front-side stability",
+        "references": [
+          { "channel": "DanBlewett", "title": "Demonstrating The Best Pitching Drills For Youth Pitchers", "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk" }
+        ]
+      },
+      "DC-PIT-04": {
+        "label": "On-time arm action without rushing",
+        "references": [
+          { "channel": "Driveline Baseball", "title": "Fun Youth Baseball Drill for Pitching: Levels", "url": "https://www.youtube.com/watch?v=QHB0iUm10As" },
+          { "channel": "ARMPitchingDevelopment", "title": "Youth Baseball Pitching Mechanics Simplified", "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ" }
+        ]
+      },
+      "DC-PIT-05": {
+        "label": "Firm front-leg brace at release",
+        "references": [
+          { "channel": "ARMPitchingDevelopment", "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers", "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU" }
+        ]
+      },
+      "DC-PIT-06": {
+        "label": "Trunk tilt & release consistency",
+        "references": [
+          { "channel": "Driveline Baseball", "title": "Fun Youth Baseball Drill for Pitching: Levels", "url": "https://www.youtube.com/watch?v=QHB0iUm10As" }
+        ]
+      },
+      "DC-PIT-07": {
+        "label": "Head position through release",
+        "references": [
+          { "channel": "DanBlewett", "title": "Pitching Drills That Are Easy to Learn and Teach", "url": "https://www.youtube.com/watch?v=mFkBc07D_hA&vl=en" }
+        ]
+      },
+      "DC-PIT-08": {
+        "label": "Deceleration & athletic fielding finish",
+        "references": [
+          { "channel": "DanBlewett", "title": "Demonstrating The Best Pitching Drills For Youth Pitchers", "url": "https://www.youtube.com/watch?v=WhWs3_G9xsk" }
+        ]
+      },
+      "DC-PIT-09": {
+        "label": "Repeatable tempo from stretch/windup",
+        "references": [
+          { "channel": "ARMPitchingDevelopment", "title": "Youth Baseball Pitching Mechanics Simplified", "url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ" }
+        ]
+      },
+      "DC-PIT-10": {
+        "label": "Command & strike-zone repeatability",
+        "references": [
+          { "channel": "ARMPitchingDevelopment", "title": "TOP 10 Youth Pitching Drills For Developing Young Baseball Pitchers", "url": "https://www.youtube.com/watch?v=SSEy0p2VIyU" }
+        ]
+      }
+    }
   },
   "fielding": {
-    "notes": "Populate verified YouTube URLs per check during your link audit.",
-    "checks_01_to_10": [
-      { "id": "DC-FLD-01", "focus": "Ready stance & weight on balls of feet", "channels": ["UltimateBaseballTraining", "YouGoProBaseball"] },
-      { "id": "DC-FLD-02", "focus": "First-step burst & angle", "channels": ["YouGoProBaseball", "AntonelliBaseball"] },
-      { "id": "DC-FLD-03", "focus": "Glove out in front of eyes/body", "channels": ["UltimateBaseballTraining", "AntonelliBaseball"] },
-      { "id": "DC-FLD-04", "focus": "Hip hinge & low posture (no butt-up)", "channels": ["YouGoProBaseball", "UltimateBaseballTraining"] },
-      { "id": "DC-FLD-05", "focus": "Soft hands & two-hand funnel", "channels": ["UltimateBaseballTraining", "AntonelliBaseball"] },
-      { "id": "DC-FLD-06", "focus": "Crow-hop / transfer footwork", "channels": ["YouGoProBaseball", "AntonelliBaseball"] },
-      { "id": "DC-FLD-07", "focus": "Chest aligned to target on throw", "channels": ["AntonelliBaseball", "YouGoProBaseball"] },
-      { "id": "DC-FLD-08", "focus": "Backhand / forehand recovery balance", "channels": ["UltimateBaseballTraining", "YouGoProBaseball"] },
-      { "id": "DC-FLD-09", "focus": "Pop-up / fly-ball routing & vision", "channels": ["MOJO Sports", "AntonelliBaseball"] },
-      { "id": "DC-FLD-10", "focus": "Reset to athletic cover position", "channels": ["YouGoProBaseball", "AntonelliBaseball"] }
-    ]
+    "checks": {
+      "DC-FLD-01": {
+        "label": "Ready stance & weight on balls of feet",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "Ultimate Baseball Fielding Drills (HD)", "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI" }
+        ]
+      },
+      "DC-FLD-02": {
+        "label": "First-step burst & angle",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "BEST Baseball Fielding Drills for Youth Players!", "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ" }
+        ]
+      },
+      "DC-FLD-03": {
+        "label": "Glove out in front of eyes/body",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "Simple & Easy Baseball Fielding Drills for Kids!", "url": "https://www.youtube.com/watch?v=n7_mciKbLRo" }
+        ]
+      },
+      "DC-FLD-04": {
+        "label": "Hip hinge & low posture (no butt-up)",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "Baseball Fielding Drills - Point Positioning Drill", "url": "https://m.youtube.com/live/y_YqRQ86Pp8?pp=QAFIAQ%3D%3D" }
+        ]
+      },
+      "DC-FLD-05": {
+        "label": "Soft hands & two-hand funnel",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "Simple & Easy Baseball Fielding Drills for Kids!", "url": "https://www.youtube.com/watch?v=n7_mciKbLRo" }
+        ]
+      },
+      "DC-FLD-06": {
+        "label": "Crow-hop / transfer footwork",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "BEST Baseball Fielding Drills for Youth Players!", "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ" }
+        ]
+      },
+      "DC-FLD-07": {
+        "label": "Chest aligned to target on throw",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "Ultimate Baseball Fielding Drills (HD)", "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI" }
+        ]
+      },
+      "DC-FLD-08": {
+        "label": "Backhand / forehand recovery balance",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "BEST Baseball Fielding Drills for Youth Players!", "url": "https://www.youtube.com/watch?v=luZhY8BGPsQ" }
+        ]
+      },
+      "DC-FLD-09": {
+        "label": "Pop-up / fly-ball routing & vision",
+        "references": [
+          { "channel": "DominateTheDiamond", "title": "3 great drills for teaching kids how to catch fly balls", "url": "https://www.youtube.com/watch?v=Lnfgd_ld_CM" },
+          { "channel": "UltimateBaseballTraining", "title": "How to Catch a Fly Ball | Baseball Outfield Tips", "url": "https://www.youtube.com/watch?v=WdbqY-glNxA" }
+        ]
+      },
+      "DC-FLD-10": {
+        "label": "Reset to athletic cover position",
+        "references": [
+          { "channel": "UltimateBaseballTraining", "title": "Ultimate Baseball Fielding Drills (HD)", "url": "https://www.youtube.com/watch?v=Bt0BA-4D8mI" }
+        ]
+      }
+    }
   }
 }
