@@ -1,0 +1,923 @@
+{
+  "schema_version": "3.0.0",
+  "analyzer_contract": {
+    "upload_accept": [
+      ".mp4",
+      ".mov",
+      ".webm"
+    ],
+    "max_recommended_mb": 250,
+    "processing_mode": "client_side_only",
+    "analyzer_modules": {
+      "hitting": "src/analyzer/hittingAnalyzer.ts",
+      "pitching": "src/analyzer/pitchingAnalyzer.ts",
+      "fielding": "src/analyzer/fieldingAnalyzer.ts"
+    }
+  },
+  "hitting": [
+    {
+      "id": "hit-01",
+      "drill_code": "DC-HIT-01-HEAD-STAB",
+      "check_name": "Head stability & tilt",
+      "cue": "Keep eyes on the contact zone without excessive head drop or lunge.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "YouGoProBaseball",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=UeJpXF55kvs",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_side_*.(mp4|mov)",
+        "camera_plane": "side_open_or_closed",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "HEAD_DRIFT_THRESHOLD",
+        "checkpoints_sec": {
+          "load": 0.4,
+          "contact": 0.95,
+          "finish": 1.45
+        },
+        "confidence_min": 0.72,
+        "trigger_condition": "head_bbox_displacement_pct > 12"
+      },
+      "drill_card_file": "src/drills/cards/hit-01.json"
+    },
+    {
+      "id": "hit-02",
+      "drill_code": "DC-HIT-02-CAST-HANDS",
+      "check_name": "Casting hands away from body",
+      "cue": "Keep hands tight to the body on launch instead of sweeping out early.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=ZYFPjIa4n5E",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_cast_*.(mp4|mov)",
+        "camera_plane": "side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "HAND_PATH_CAST_OFFSET",
+        "checkpoints_sec": {
+          "load": 0.45,
+          "contact": 0.92,
+          "finish": 1.4
+        },
+        "confidence_min": 0.72,
+        "trigger_condition": "wrist_to_torso_extension_pct > 38"
+      },
+      "drill_card_file": "src/drills/cards/hit-02.json"
+    },
+    {
+      "id": "hit-03",
+      "drill_code": "DC-HIT-03-DROP-SHLDR",
+      "check_name": "Dropping back shoulder",
+      "cue": "Maintain controlled shoulder tilt without dipping under the pitch.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "AntonelliBaseball",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=VqOmB2PyL-U",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_shoulder_*.(mp4|mov)",
+        "camera_plane": "side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "BACK_SHOULDER_DIP",
+        "checkpoints_sec": {
+          "load": 0.38,
+          "contact": 0.9,
+          "finish": 1.38
+        },
+        "confidence_min": 0.72,
+        "trigger_condition": "shoulder_tilt_drop_deg > 18"
+      },
+      "drill_card_file": "src/drills/cards/hit-03.json"
+    },
+    {
+      "id": "hit-04",
+      "drill_code": "DC-HIT-04-STEP-BUCKET",
+      "check_name": "Stepping in the bucket",
+      "cue": "Stride toward the pitcher rather than opening front hip away.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "YouGoProBaseball",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=UeJpXF55kvs",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_stride_*.(mp4|mov)",
+        "camera_plane": "side_open_or_closed",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "STRIDE_OPEN_BUCKET",
+        "checkpoints_sec": {
+          "load": 0.35,
+          "contact": 0.88,
+          "finish": 1.35
+        },
+        "confidence_min": 0.7,
+        "trigger_condition": "front_foot_lateral_drift_pct > 15"
+      },
+      "drill_card_file": "src/drills/cards/hit-04.json"
+    },
+    {
+      "id": "hit-05",
+      "drill_code": "DC-HIT-05-NO-HIP-ROT",
+      "check_name": "Poor hip rotation / pivot",
+      "cue": "Engage back-foot pivot and hip turn in sync with upper body.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=ZYFPjIa4n5E",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_hips_*.(mp4|mov)",
+        "camera_plane": "side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "HIP_ROTATION_LAG",
+        "checkpoints_sec": {
+          "load": 0.42,
+          "contact": 0.94,
+          "finish": 1.42
+        },
+        "confidence_min": 0.72,
+        "trigger_condition": "pelvis_rotation_delta_deg < 25"
+      },
+      "drill_card_file": "src/drills/cards/hit-05.json"
+    },
+    {
+      "id": "hit-06",
+      "drill_code": "DC-HIT-06-PULL-EARLY",
+      "check_name": "Pulling off the ball early",
+      "cue": "Stay connected through contact instead of flying the front shoulder open.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "AntonelliBaseball",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=VqOmB2PyL-U",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_pull_*.(mp4|mov)",
+        "camera_plane": "side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "EARLY_FRONT_SHOULDER_OPEN",
+        "checkpoints_sec": {
+          "load": 0.4,
+          "contact": 0.92,
+          "finish": 1.45
+        },
+        "confidence_min": 0.72,
+        "trigger_condition": "chest_open_angle_at_contact_deg > 40"
+      },
+      "drill_card_file": "src/drills/cards/hit-06.json"
+    },
+    {
+      "id": "hit-07",
+      "drill_code": "DC-HIT-07-BAR-ARM",
+      "check_name": "Barring front arm",
+      "cue": "Keep slight elbow flexion at load before extending through contact.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "YouGoProBaseball",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=UeJpXF55kvs",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_arm_*.(mp4|mov)",
+        "camera_plane": "side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "LEAD_ARM_BAR_LOCK",
+        "checkpoints_sec": {
+          "load": 0.36,
+          "contact": 0.9,
+          "finish": 1.38
+        },
+        "confidence_min": 0.7,
+        "trigger_condition": "lead_elbow_angle_load_deg > 155"
+      },
+      "drill_card_file": "src/drills/cards/hit-07.json"
+    },
+    {
+      "id": "hit-08",
+      "drill_code": "DC-HIT-08-WEIGHT-SHIFT",
+      "check_name": "Weight shift & load timing",
+      "cue": "Load back slightly before front foot plants so weight transfers cleanly.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=ZYFPjIa4n5E",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_load_*.(mp4|mov)",
+        "camera_plane": "side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "WEIGHT_TRANSFER_SYNC",
+        "checkpoints_sec": {
+          "load": 0.3,
+          "contact": 0.88,
+          "finish": 1.4
+        },
+        "confidence_min": 0.7,
+        "trigger_condition": "com_back_shift_pct < 8"
+      },
+      "drill_card_file": "src/drills/cards/hit-08.json"
+    },
+    {
+      "id": "hit-09",
+      "drill_code": "DC-HIT-09-TOP-RELEASE",
+      "check_name": "Premature top-hand release",
+      "cue": "Finish through the ball with both hands before one-handed release.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "AntonelliBaseball",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=VqOmB2PyL-U",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_finish_*.(mp4|mov)",
+        "camera_plane": "side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "TOP_HAND_EARLY_RELEASE",
+        "checkpoints_sec": {
+          "load": 0.45,
+          "contact": 0.96,
+          "finish": 1.5
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "wrist_separation_pre_contact_flag == true"
+      },
+      "drill_card_file": "src/drills/cards/hit-09.json"
+    },
+    {
+      "id": "hit-10",
+      "drill_code": "DC-HIT-10-FINISH-BAL",
+      "check_name": "Unbalanced finish",
+      "cue": "Hold an athletic finish without lunging forward over the plate.",
+      "camera_angle": "Side view, full body",
+      "channel_name": "YouGoProBaseball",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=UeJpXF55kvs",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "hit_bal_*.(mp4|mov)",
+        "camera_plane": "side_open_or_closed",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-hitting-side-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/hittingAnalyzer.ts",
+        "rule_id": "FINISH_BALANCE_SCORE",
+        "checkpoints_sec": {
+          "load": 0.45,
+          "contact": 0.95,
+          "finish": 1.55
+        },
+        "confidence_min": 0.7,
+        "trigger_condition": "finish_balance_score < 0.65"
+      },
+      "drill_card_file": "src/drills/cards/hit-10.json"
+    }
+  ],
+  "pitching": [
+    {
+      "id": "pitch-01",
+      "drill_code": "DC-PIT-01-BALANCE-LIFT",
+      "check_name": "Leg-lift balance & sway",
+      "cue": "Hold balanced knee lift; stop immediately if arm/shoulder pain occurs.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "External YouTube drill",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=Mxr2IeFkUyI&vl=en",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_lift_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "LEG_LIFT_SWAY",
+        "checkpoints_sec": {
+          "load": 0.5,
+          "contact": 1.15,
+          "finish": 1.7
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "pelvis_sway_pct > 14 OR fps < 60"
+      },
+      "drill_card_file": "src/drills/cards/pitch-01.json"
+    },
+    {
+      "id": "pitch-02",
+      "drill_code": "DC-PIT-02-STRIDE-SHORT",
+      "check_name": "Striding too short",
+      "cue": "Build controlled stride length without rushing front-foot plant.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "ARMPitchingDevelopment",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_stride_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "SHORT_STRIDE_RATIO",
+        "checkpoints_sec": {
+          "load": 0.48,
+          "contact": 1.12,
+          "finish": 1.68
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "stride_span_to_height_ratio < 0.65"
+      },
+      "drill_card_file": "src/drills/cards/pitch-02.json"
+    },
+    {
+      "id": "pitch-03",
+      "drill_code": "DC-PIT-03-STRIDE-ALIGN",
+      "check_name": "Stride direction offline",
+      "cue": "Align stride toward target line; stop immediately if pain occurs.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "ARMPitchingDevelopment",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_line_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "STRIDE_LINE_DEVIATION",
+        "checkpoints_sec": {
+          "load": 0.45,
+          "contact": 1.1,
+          "finish": 1.65
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "stride_angle_offset_deg > 15"
+      },
+      "drill_card_file": "src/drills/cards/pitch-03.json"
+    },
+    {
+      "id": "pitch-04",
+      "drill_code": "DC-PIT-04-OPEN-EARLY",
+      "check_name": "Opening hips/shoulders early",
+      "cue": "Stay closed during stride until front foot plants.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "External YouTube drill",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=Mxr2IeFkUyI&vl=en",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_open_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "PREMATURE_HIP_OPEN",
+        "checkpoints_sec": {
+          "load": 0.46,
+          "contact": 1.12,
+          "finish": 1.68
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "hip_open_before_footstrike_deg > 25"
+      },
+      "drill_card_file": "src/drills/cards/pitch-04.json"
+    },
+    {
+      "id": "pitch-05",
+      "drill_code": "DC-PIT-05-ARM-LATE",
+      "check_name": "Late arm / inefficient path",
+      "cue": "Sync arm lift with foot strike; stop immediately if pain occurs.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "ARMPitchingDevelopment",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_arm_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "LATE_ARM_SEPARATION",
+        "checkpoints_sec": {
+          "load": 0.5,
+          "contact": 1.15,
+          "finish": 1.72
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "wrist_lag_at_footstrike_deg > 35"
+      },
+      "drill_card_file": "src/drills/cards/pitch-05.json"
+    },
+    {
+      "id": "pitch-06",
+      "drill_code": "DC-PIT-06-ELBOW-DROP",
+      "check_name": "Dropped elbow at cocking",
+      "cue": "Watch for elbow drop or inverted-W cues; stop if any pain occurs.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "ARMPitchingDevelopment",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=6gRVr8wKf6U",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_elbow_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "ELBOW_PLANE_DROP",
+        "checkpoints_sec": {
+          "load": 0.52,
+          "contact": 1.18,
+          "finish": 1.75
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "elbow_below_shoulder_cocking_flag == true"
+      },
+      "drill_card_file": "src/drills/cards/pitch-06.json"
+    },
+    {
+      "id": "pitch-07",
+      "drill_code": "DC-PIT-07-GLOVE-FLY",
+      "check_name": "Glove-side flying out",
+      "cue": "Tuck glove side cleanly toward ribs instead of pulling offline.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "External YouTube drill",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=Mxr2IeFkUyI&vl=en",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_glove_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "GLOVE_SIDE_ABDUCTION",
+        "checkpoints_sec": {
+          "load": 0.48,
+          "contact": 1.14,
+          "finish": 1.7
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "glove_wrist_lateral_drift_pct > 20"
+      },
+      "drill_card_file": "src/drills/cards/pitch-07.json"
+    },
+    {
+      "id": "pitch-08",
+      "drill_code": "DC-PIT-08-LOWER-HALF",
+      "check_name": "Lack of lower-half drive",
+      "cue": "Drive momentum from back leg into a braced front leg.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "ARMPitchingDevelopment",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=wqrHMKqvBVQ",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_drive_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "LOWER_HALF_DRIVE_LOW",
+        "checkpoints_sec": {
+          "load": 0.45,
+          "contact": 1.1,
+          "finish": 1.66
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "back_hip_forward_impulse_proxy < 0.5"
+      },
+      "drill_card_file": "src/drills/cards/pitch-08.json"
+    },
+    {
+      "id": "pitch-09",
+      "drill_code": "DC-PIT-09-KNEE-BLOCK",
+      "check_name": "Insufficient front-knee block",
+      "cue": "Stabilize front leg at release so trunk can rotate over it.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "ARMPitchingDevelopment",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=6gRVr8wKf6U",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_block_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "FRONT_KNEE_COLLAPSE",
+        "checkpoints_sec": {
+          "load": 0.5,
+          "contact": 1.18,
+          "finish": 1.72
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "front_knee_flexion_delta_deg > 22"
+      },
+      "drill_card_file": "src/drills/cards/pitch-09.json"
+    },
+    {
+      "id": "pitch-10",
+      "drill_code": "DC-PIT-10-FINISH-POST",
+      "check_name": "Finish balance & decel",
+      "cue": "Finish athletic and balanced; stop immediately if pain occurs.",
+      "camera_angle": "Open-side, 60fps preferred",
+      "channel_name": "ARMPitchingDevelopment",
+      "credit_note": "External YouTube drill - stop if pain",
+      "youtube_url": "https://www.youtube.com/watch?v=6gRVr8wKf6U",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "pitch_finish_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 60,
+        "recommended_fps": 120,
+        "framing_zone_id": "frame-pitching-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/pitchingAnalyzer.ts",
+        "rule_id": "DECEL_BALANCE_CHECK",
+        "checkpoints_sec": {
+          "load": 0.5,
+          "contact": 1.2,
+          "finish": 1.8
+        },
+        "confidence_min": 0.75,
+        "trigger_condition": "trunk_tilt_finish_deg > 42"
+      },
+      "drill_card_file": "src/drills/cards/pitch-10.json"
+    }
+  ],
+  "fielding": [
+    {
+      "id": "field-01",
+      "drill_code": "DC-FLD-01-STANCE-BASE",
+      "check_name": "High/narrow ready stance",
+      "cue": "Bend knees with weight on balls of feet for quick reaction.",
+      "camera_angle": "Front-on view",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=EZtJ9JNPE2k",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_stance_*.(mp4|mov)",
+        "camera_plane": "front_on_stance",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-front-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "READY_STANCE_WIDTH",
+        "checkpoints_sec": {
+          "load": 0.3,
+          "contact": 0.75,
+          "finish": 1.2
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "stance_hip_drop_pct < 10"
+      },
+      "drill_card_file": "src/drills/cards/field-01.json"
+    },
+    {
+      "id": "field-02",
+      "drill_code": "DC-FLD-02-PREP-TIMING",
+      "check_name": "Late or missed prep step",
+      "cue": "Time hop/prep step with release rather than standing flat-footed.",
+      "camera_angle": "Front-on or open view",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=dGO2RfJVSLg",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_prep_*.(mp4|mov)",
+        "camera_plane": "front_or_open",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-front-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "PREP_STEP_TIMING",
+        "checkpoints_sec": {
+          "load": 0.32,
+          "contact": 0.8,
+          "finish": 1.28
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "ankle_hop_impulse_missing_flag == true"
+      },
+      "drill_card_file": "src/drills/cards/field-02.json"
+    },
+    {
+      "id": "field-03",
+      "drill_code": "DC-FLD-03-GLOVE-PLANE",
+      "check_name": "Fielding behind body / glove back",
+      "cue": "Field out in front of eyes so bounces stay visible.",
+      "camera_angle": "Front-on or open view",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=EZtJ9JNPE2k",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_glove_*.(mp4|mov)",
+        "camera_plane": "front_or_open",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-front-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "GLOVE_PLANE_OFFSET",
+        "checkpoints_sec": {
+          "load": 0.35,
+          "contact": 0.85,
+          "finish": 1.35
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "glove_to_torso_depth_ratio < 0.2"
+      },
+      "drill_card_file": "src/drills/cards/field-03.json"
+    },
+    {
+      "id": "field-04",
+      "drill_code": "DC-FLD-04-CHEST-BLOCK",
+      "check_name": "Stabbing at hops vs blocking",
+      "cue": "Get square and cushion/block bad hops instead of jabbing.",
+      "camera_angle": "Front-on or open view",
+      "channel_name": "yougotmojo",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=X9C52lE4M6Y",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_hops_*.(mp4|mov)",
+        "camera_plane": "front_or_open",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-front-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "HOP_CUSHION_GATE",
+        "checkpoints_sec": {
+          "load": 0.35,
+          "contact": 0.82,
+          "finish": 1.3
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "wrist_jab_velocity_spike_flag == true"
+      },
+      "drill_card_file": "src/drills/cards/field-04.json"
+    },
+    {
+      "id": "field-05",
+      "drill_code": "DC-FLD-05-FUNNEL-HANDS",
+      "check_name": "One-hand funnel / slow transfer",
+      "cue": "Bring ball smoothly to throwing hand before releasing.",
+      "camera_angle": "Front-on or open view",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=dGO2RfJVSLg",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_funnel_*.(mp4|mov)",
+        "camera_plane": "front_or_open",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-front-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "FUNNEL_TRANSFER_LAG",
+        "checkpoints_sec": {
+          "load": 0.38,
+          "contact": 0.88,
+          "finish": 1.4
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "hands_merge_latency_sec > 0.45"
+      },
+      "drill_card_file": "src/drills/cards/field-05.json"
+    },
+    {
+      "id": "field-06",
+      "drill_code": "DC-FLD-06-FOOTWORK-ANGLE",
+      "check_name": "Straight-line pursuit vs angle",
+      "cue": "Take curved angles to cut off grounders and stay balanced.",
+      "camera_angle": "Front-on or open view",
+      "channel_name": "yougotmojo",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=X9C52lE4M6Y",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_angle_*.(mp4|mov)",
+        "camera_plane": "front_or_open",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-front-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "APPROACH_LINE_DRIFT",
+        "checkpoints_sec": {
+          "load": 0.3,
+          "contact": 0.82,
+          "finish": 1.35
+        },
+        "confidence_min": 0.65,
+        "trigger_condition": "lateral_path_variance_pct > 25"
+      },
+      "drill_card_file": "src/drills/cards/field-06.json"
+    },
+    {
+      "id": "field-07",
+      "drill_code": "DC-FLD-07-CROW-HOP",
+      "check_name": "Shuffling instead of crow-hop",
+      "cue": "Use a clean crow-hop or skip transfer into the throw.",
+      "camera_angle": "Open-side view",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=EZtJ9JNPE2k",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_crowhop_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "CROW_HOP_TRANSFER",
+        "checkpoints_sec": {
+          "load": 0.4,
+          "contact": 0.95,
+          "finish": 1.5
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "step_behind_displacement_pct < 12"
+      },
+      "drill_card_file": "src/drills/cards/field-07.json"
+    },
+    {
+      "id": "field-08",
+      "drill_code": "DC-FLD-08-BACKHAND-ERR",
+      "check_name": "Awkward backhand posture",
+      "cue": "Drop back hip and match glove angle on backhand balls.",
+      "camera_angle": "Front-on or open view",
+      "channel_name": "UltimateBaseballTraining",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=dGO2RfJVSLg",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_backhand_*.(mp4|mov)",
+        "camera_plane": "front_or_open",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-front-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "BACKHAND_HIP_DROP",
+        "checkpoints_sec": {
+          "load": 0.35,
+          "contact": 0.86,
+          "finish": 1.38
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "backhand_shoulder_tilt_deg < 10"
+      },
+      "drill_card_file": "src/drills/cards/field-08.json"
+    },
+    {
+      "id": "field-09",
+      "drill_code": "DC-FLD-09-FIRSTBASE-STRETCH",
+      "check_name": "Stretching too early at 1B",
+      "cue": "Track the throw first, then stretch toward the ball.",
+      "camera_angle": "Front-on or open view",
+      "channel_name": "yougotmojo",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=X9C52lE4M6Y",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_1b_*.(mp4|mov)",
+        "camera_plane": "front_or_open",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-front-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "EARLY_STRETCH_FLAG",
+        "checkpoints_sec": {
+          "load": 0.32,
+          "contact": 0.84,
+          "finish": 1.35
+        },
+        "confidence_min": 0.65,
+        "trigger_condition": "manual_checkpoint_flag == true"
+      },
+      "drill_card_file": "src/drills/cards/field-09.json"
+    },
+    {
+      "id": "field-10",
+      "drill_code": "DC-FLD-10-CUTOFF-THROW",
+      "check_name": "Rushed/offline cutoff throw",
+      "cue": "Square chest to target and finish through release.",
+      "camera_angle": "Open-side view",
+      "channel_name": "yougotmojo",
+      "credit_note": "External YouTube drill - factual credit",
+      "youtube_url": "https://www.youtube.com/watch?v=X9C52lE4M6Y",
+      "status": "active",
+      "upload_file_spec": {
+        "expected_filename_pattern": "field_throw_*.(mp4|mov)",
+        "camera_plane": "open_side_full_body",
+        "min_fps": 30,
+        "recommended_fps": 60,
+        "framing_zone_id": "frame-fielding-open-v1"
+      },
+      "analyzer_binding": {
+        "analyzer_file": "src/analyzer/fieldingAnalyzer.ts",
+        "rule_id": "THROW_RELEASE_BALANCE",
+        "checkpoints_sec": {
+          "load": 0.42,
+          "contact": 0.98,
+          "finish": 1.52
+        },
+        "confidence_min": 0.68,
+        "trigger_condition": "manual_checkpoint_flag == true"
+      },
+      "drill_card_file": "src/drills/cards/field-10.json"
+    }
+  ]
+}
